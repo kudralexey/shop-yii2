@@ -1,0 +1,9 @@
+.env
+/vendor/
+/runtime/*
+!/runtime/.gitkeep
+/web/assets/*
+!/web/assets/.gitkeep
+composer.phar
+.idea/
+.vscode/
